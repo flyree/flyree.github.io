@@ -29,6 +29,8 @@ News
 
 <!-- Add newer items at the top, using the same [Mon. Year] : ... format. -->
 
+[Dec. 2026] : Our project "Collaborative Research: CSSI: Elements: A Hybrid Quantum-HPC Computational Framework for Drug Discovery" is funded by the <strong>NSF</strong> (OAC CSSI program)! I am the PI of the UTA award ($199,680), a three-year collaboration (Dec. 2026 – Nov. 2029) with Kent State University and the University of Oregon.
+
 [Oct. 2026] : Our paper "Quantum-Guided Ensemble Generation for Accurate Drug-Binding Pocket Prediction: Application to KRAS" is accepted to <strong>PNAS</strong> (Proceedings of the National Academy of Sciences)!
 
 [Sep. 2026] : Our proposal "STRATA: Adaptive Roll-Forward Recovery with Hierarchical Checkpoint/Restart for Trainium Post-Training" received the <strong>Amazon Research Award</strong> (Build on Trainium, Spring 2026), with $200,000 in AWS credits!
