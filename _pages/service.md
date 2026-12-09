@@ -14,9 +14,10 @@ author_profile: true
 * **Technical Program Committee**
     * IPDPS, 2024, 2027
     * ASPLOS, 2027 (external reviewer)
-    * SC, 2026
+    * SC, 2026, 2027
     * DSN, 2020 - 2023, 2025 - 2027
-    * HPDC, 2023, 2025, 2026
+    * HPDC, 2023, 2025 - 2027
+    * ICS, 2027
     * ICCAD, 2023, 2026
     * DATE, 2026
     * IEEE QCE, 2023 - 2026
