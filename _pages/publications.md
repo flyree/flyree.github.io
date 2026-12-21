@@ -10,6 +10,10 @@ author_profile: true
 
 Here is the [full publication list](/full_publications/).
 
+* PrisonBreak: Jailbreaking LLMs with at Most Twenty-Five Targeted Bit-flips.<br/>
+Zachary Coalson, Jeonghyun Woo, Chris S. Lin, Joyce Qu, Yu Sun, Shiyang Chen, Lishan Yang, Gururaj Saileshwar, Prashant J. Nair, <strong>Bo Fang</strong>, Sanghyun Hong<br/>
+<strong>[ICLR '27]</strong>, The Fifteenth International Conference on Learning Representations<br/>
+
 * Quantum-Guided Ensemble Generation for Accurate Drug-Binding Pocket Prediction: Application to KRAS.<br/>
 Yuqi Zhang, Yunguang Qiu, William Martin, Yuxin Yang, Sixu Chen, <strong>Bo Fang</strong>, Jieyang Chen, Zixu Wang, Sherry Fang, Siwei Chen, Junhan Zhao, Junzhou Huang, Joseph Loscalzo, Qiang Guan, Ruth Nussinov, Feixiong Cheng<br/>
 <strong>[PNAS]</strong>, Proceedings of the National Academy of Sciences<br/>
